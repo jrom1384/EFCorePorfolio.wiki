@@ -9,7 +9,7 @@ It started when I take refresher in defensive programming, and continue learning
 
  After the DataLayer Project, I then created the EFCore.ServiceLayer and EFCore.DTO. **EFCore.ServiceLayer** is the business logic which would handle the validation and access to data layer. Pushing and retrieving of data is handled by **EFCore.DTO** from mvc, razor page and api to the service layer and vice versa.
 
- I had created to web user interface for this project one is the EFCore.MVC and EFCore.Razor.
+ I had created two web user interface for this project one is the EFCore.MVC and EFCore.Razor.
 
 
 
