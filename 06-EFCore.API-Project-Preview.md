@@ -8,7 +8,7 @@
 
 **3. EFCore.API has JWT (Json Web Token) authentication, it is required to register or use any of our defined users.**
 
-   -- Defined username and password
+   -Defined username and password
 
  * username : client.mvc
  * password : client.mvc
