@@ -1,3 +1,3 @@
-**1. In the Solution Explorer, right click "EFCore.API" and select "Set as StartUp Project" and click run.**
+**1. In the Solution Explorer, right click "EFCore.API", select "Set as StartUp Project" and run.**
 
 ![](https://lh3.googleusercontent.com/B0q7-QV5vaorfCfLTP-3pFLV08aQxyVU1lNPFcimNTeTCW2G4Nmms7y96WbdQyCpTBo49fTE6Gj90vR4p7_jFb6GemF-1aKLIjXdn68gDOCeykFKZfHfzt6BOFxWo4WMTmu4dl2FOUu_U6-V9OI636x6YCSqx1D_epV99-c4iK6DcuYF2wljzjqXJLIlcuV4ADqYFGaZcNpxkPjRAJLRdnwTNZ_2y5bGkUyfORFUteOijxzaLFX9wgSOB19i3cnWjlIuX1nNgczxBtdJZvR6tGLZlOgTwV9tOo4J3L95uGhH9sf5v6kMtlg3OwB1Z-9yxQPI43b8C88hyXQCYyka5LmDJymr0J0kw_XOXJ6aY43PnCveJiRCTf8iC_BSOdA-rejYOaZjB6MCubso8ZBPQHHbVBJxa44QpQ3BZGBEk1XLk6VBBNfKuJW1hafZLHJqjmqrvtwKhJNpryB6PWQHwJKe1CSOnaPRaxuXHqbd28gED4bAGz7Owzag-yWdrkCkGc6dOZO21AI0XP1qdbtrrNLxqK1XyRfqei2GT7ddbryAQkYfGywqHMZkVcK4hmnvlFeYDwfuFAC4reRZPmNgiyS5pBeNVXqWSOBBnUljXji-BeydUYsxLGyDbenZhBdD6pylcFD4cSmw1sSko7f31LYKD0tcvBuZtLSTAwjHqERLAbqV4_YErg=w340-h657-no)
