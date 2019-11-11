@@ -1,4 +1,4 @@
-This project is similar to EFCore.MVC user interface, except it is in razor page format.
+This project is similar to EFCore.MVC user interface, except that it is in razor page format.
 
 **1. Department Listing**
 
