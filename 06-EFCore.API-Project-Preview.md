@@ -6,9 +6,14 @@
 
 ![](https://lh3.googleusercontent.com/nZ9zcJVaMInwHm-hY7HXIXAoVUr8fr_l7xV93F2fpQTB1UWFbgwl4AURhN0yW7YcfVnzPPG2IIBbqvpO4XbfTYt-U_Qc4l5vxXtjc4Xave7UzFMtLbvzALQrOvoJ2-Yejjk80z5k4O67jcpMF8X_sZkzQJsVwjy1bnjSr1nbLFZo4nLUdWD-iHlXKVZFc6ShsU_f6WrngxD5JpNl35IiDzqC-28T8re3a8ubCfNYuP9aJ-jkJod5IpKCjl1HTxMuogDrp7HRVQGqohbpEVabmS79VemEj4hhEcwuBee4g5Bn_MQs90JCcXHXYWdN86QKdEk3kjmaj4mQDDHp9orE6AJRWhjZ4Zd0WPIGI1wzuHXixdLlvppw6x4N2TgOPCQ5SIGbfd-bxxk_NNlH1Mk4NmdMBkFgBfxiQiNpKwXB8O_IkGBVYaLhqjDb64RXU9QFrkFsIMIXd4z0OMuKWKzVd1uooWtesftdKeRPK0ZP8Ki4KwGg_fObbogsKcU48X3ptRMkITBc7rwK1Lnb1phRKaFY0PC48qq-22vuyvyXW3TmbAYBNvJsvQz5v_I5N5VvH8-9L2TPZDILlS7I0mp1ctcvcl4TYCVTVL6WmJ7NU0PP4G-OQ8_fUutHTVIHV6MsWbka0ZYrHYYfWc4pQp-jNZh6HQE8rsMwVxe4N-ZjVxdcDNbXuVcoqA=w1210-h657-no)
 
-**3. To register, under "/api/ApiClients/register", click "Try it out button" then enter the details and click "Execute" button.**
+**3. To register, enter the details and click "Execute" button.**
 
 ![](https://lh3.googleusercontent.com/SyiptujdDAn9BQi1jZpz9UJRnf-Kn0CMprDG_MTXStzyQKXEIPbM-doB3SCflYZEH8lKW2IiKecJI7gnqpbuODJ3UsP6Phd6aIWJp2E0VYrvwF--zPjOtBU8USLv7csWy1Zplc4P0EdyeeiEir_FiBLboIYCmQar1shqLJGJhbWW8D7xm1u9zb-eV7SMU8XZvURpoGBgL_ClzSNkf2uIqRU-gCtfX5i6hy47mTWRWHkP-tCty1GWD6U4Lh-sUaQdxbAXVWTnKF06Z7tIk9yfYPI1Mwdh8cceQxVFFDSJY8_8tCpPQWaUmt7WvGEm0ZVztIh96TFw2NvSE9X61WP7yHZLjPVQjIM_4ciMbVplqEkMEOrX0zcpj01GnfjYzx37PfqM9ul4tKaOl3oTmMMU_g_Msr6hRr8sRDHafxg9yz2H7YGrSZzrDYM_47kFa4mwad-H0Syfg187XGazqGlSDJBXYJLpVCEx9-iBM4IfFyrS4nIIQ_mFDW5C79Sv2SO0BQ9tnnGTC4fwoSczNGhMVNOcKRnH3YlNEXIenjRSUCpJMy4cAm8RkjpUfRgx4k_Drhgy-TC5bW7_p0M86_Ey0HohDyqDOIlYs7u-ATSfb8Ah-gX-yUeqvPIH5QeoLzEHPVyCvk0nlKZ62M0vQvTxa-WrbsxT7DgELcOKN4gWnHHEtkjREMdDHQ=w1333-h657-no)
+
+Or, you can use one of our defined users.
+
+ * username : client.mvc
+ * password : client.mvc
 
 **4. EFCore.API usage **
 
@@ -20,9 +25,3 @@ b. After execution, a response should be displayed containing the "token".
 
 ![](https://lh3.googleusercontent.com/Isa9lSxgHBTuPSIxH4yFujukkyrcgTd1Qc29bfe2jDyLitP42ou9hz3iwECOEQrgecJTi7Lx-6UBwj3kwLBin_5_nXedWgNCbGKphYz2MsIDA863l1mE9n4_Qj1n6_w4QAsfcHfdINZoa_gZdyWco_a2HWCLe4QFfp-zcCdwGrcG48CNIYf5trGxn6_R4SfZzgOBUXua8STmFo7JKUyiUeyKuudN_g64OVRg_JlaNs898nxXqT9TO8ihwgVYhVq5eCtcAuC1escqTPJcdw4TJwrYAklfhbBQ6VTcVMLlF6NMFsYsjW4oSp2J_YdgI6N3_kndKM12Y39h9D80eoLe0ucunQKtPhb2iRSJR4Z-rX1GjKcQEMkbQlEOWl33P212yeZnFodN7aM-em-agyjPKvRJXXlpHifN91cy8NybDuTZqjO1ih0FMzWrqqiZ_iSNb1EH9jiFR2WBHQf9dSLUSVVQ0p-i-2IL7O0EMh8mWFph-iUVZfmih1vuMGair1X3GwfEzz2ER23Y6oIANk0H5wMEoqWqf8r94aIXNnuMkfqYGsTzaMbpq81TQdyylnc0G6tFAB-BuUvYXESh5CRCbsTFG6IRZIMK9f3qOyZLj5ujNCzhFyzGnAp79sBQXe-S3NcFRDmlh-_QKEr4M8aoy3-Os455T9ssCGS6n6txrZsi5WNiO9NqIA=w1243-h657-no)
 
-**5. EFCore.API has JWT (Json Web Token) authentication, it is required to register or use any of our defined users.**
-
-   - Defined username and password
-
- * username : client.mvc
- * password : client.mvc
