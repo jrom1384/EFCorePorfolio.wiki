@@ -8,12 +8,12 @@
 
 **3. EFCore.API has JWT (Json Web Token) authentication, it is required to register or use any of our defined users.**
 
-**a.) Defined username and password.**
+ -  Defined username and password
 
  * username : client.mvc
  * password : client.mvc
 
-**b. To register, under "/api/ApiClients/register", click "Try it out button" then enter the details and click "Execute" button.**
+**4. To register, under "/api/ApiClients/register", click "Try it out button" then enter the details and click "Execute" button.**
 
 ![](https://lh3.googleusercontent.com/SyiptujdDAn9BQi1jZpz9UJRnf-Kn0CMprDG_MTXStzyQKXEIPbM-doB3SCflYZEH8lKW2IiKecJI7gnqpbuODJ3UsP6Phd6aIWJp2E0VYrvwF--zPjOtBU8USLv7csWy1Zplc4P0EdyeeiEir_FiBLboIYCmQar1shqLJGJhbWW8D7xm1u9zb-eV7SMU8XZvURpoGBgL_ClzSNkf2uIqRU-gCtfX5i6hy47mTWRWHkP-tCty1GWD6U4Lh-sUaQdxbAXVWTnKF06Z7tIk9yfYPI1Mwdh8cceQxVFFDSJY8_8tCpPQWaUmt7WvGEm0ZVztIh96TFw2NvSE9X61WP7yHZLjPVQjIM_4ciMbVplqEkMEOrX0zcpj01GnfjYzx37PfqM9ul4tKaOl3oTmMMU_g_Msr6hRr8sRDHafxg9yz2H7YGrSZzrDYM_47kFa4mwad-H0Syfg187XGazqGlSDJBXYJLpVCEx9-iBM4IfFyrS4nIIQ_mFDW5C79Sv2SO0BQ9tnnGTC4fwoSczNGhMVNOcKRnH3YlNEXIenjRSUCpJMy4cAm8RkjpUfRgx4k_Drhgy-TC5bW7_p0M86_Ey0HohDyqDOIlYs7u-ATSfb8Ah-gX-yUeqvPIH5QeoLzEHPVyCvk0nlKZ62M0vQvTxa-WrbsxT7DgELcOKN4gWnHHEtkjREMdDHQ=w1333-h657-no)
 
