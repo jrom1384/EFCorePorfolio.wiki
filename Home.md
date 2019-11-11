@@ -1,4 +1,4 @@
-# Welcome to my EFCorePorfolio!
+# Welcome to my EFCore Porfolio!
 
  This repository was created based on what I had understand on my personal training and research about Asp.net Core 2.2.
 It started when I take refresher in defensive programming, and continue learning in C# Generics and Entity Framework. And in the process Asp.Net core was introduced, so what I did I directly jump into latest technology as of that time. As what I had learned, .Net Core supports multiple Operating System which would include Linux and it is also said that .Net Core was improved for fast database access.
