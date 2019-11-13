@@ -2,18 +2,18 @@
 - Manages SQL Database CRUD operations, contains Entity Framework Classes and Seeder objects. Follows repository pattern in accessing database objects.
 
 **EFCore.ServiceLayer**
-- The Business logic layer and the service classes which contains most of the data validation.
+- The Business logic layer and the service classes. This contains most of the data validation.
 
 **EFCore.API**
-- Web Service with JWT authentication and Swagger UI.
+- Web Service with JWT authentication and Swagger UI. Exposed service to exchange data over the internet/network.
 
 **EFCore.MVC**
-- Asp.Net Core 2.2, MVC Web, Email Registration and facebook login.
+- Asp.Net Core 2.2, MVC Web, Email Registration and facebook login. Contains listing for departments, employees, projects, roles and assignments.
 
 **EFCore.Razor**
-- Asp.Net Core 2.2, MVC Web UI, Razor Page format.
+- Asp.Net Core 2.2, Similar to EFCore.MVC but in Razor Page format. Also contains listing for departments, employees, projects, roles and assignments.
 
-**EFCore.Razor**
+**EFCore.DTO**
 - Asp.Net Core 2.2, Razor Web UI.
 
 
