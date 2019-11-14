@@ -2,8 +2,6 @@
 
  - IDE used for developing C#, Web Pages, Razor Pages, Web API and etc.
 
-![](https://visualstudio.microsoft.com/wp-content/uploads/2017/02/Community-page-installer-1-600x320.png)
-[https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
 Download : https://visualstudio.microsoft.com/vs/community/
 
 
